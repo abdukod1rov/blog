@@ -1,0 +1,12 @@
+# Site settings
+title: Samandar Abdukodirov blog
+description: Musings of a Computer Scientist.
+author: Samandar Abdukodirov
+baseurl: "/sabdukodirov.github.io"
+url: "https://abdukod1rov.github.io"
+github_username: abdukod1rov
+
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]
